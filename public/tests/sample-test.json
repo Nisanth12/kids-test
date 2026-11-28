@@ -1,0 +1,12 @@
+{
+  "id": "sample-test",
+  "title": "Sample Test – Counting",
+  "timerMinutes": null,
+  "questions": [
+    {
+      "image": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='400' height='200'><rect width='400' height='200' fill='%23EAF1FF'/><circle cx='120' cy='100' r='30' fill='%23D64545'/><circle cx='200' cy='100' r='30' fill='%23D64545'/><circle cx='280' cy='100' r='30' fill='%23D64545'/><text x='200' y='180' font-size='18' text-anchor='middle' fill='%231F2A44'>How many circles? A) 2  B) 3  C) 4  D) 5</text></svg>",
+      "correct": "B",
+      "marks": 1
+    }
+  ]
+}
