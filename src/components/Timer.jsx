@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import Icon from './Icon'
 
 const fmt = (s) =>
   `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`
@@ -15,15 +16,16 @@ export default function Timer({ minutes, onEnd }) {
       setLeft(s)
       if (s === 0) {
         clearInterval(id)
-        endRef.current() // auto-submit
+        endRef.current()
       }
     }, 500)
     return () => clearInterval(id)
   }, [minutes])
 
   return (
-    <div className={`timer ${left <= 60 ? 'timer-low' : ''}`} role="timer">
-      Time left {fmt(left)}
+    <div className={`timer-banner ${left <= 60 ? 'timer-low' : ''}`} role="timer">
+      <Icon name="clock" size={18} />
+      <span>Time left {fmt(left)}</span>
     </div>
   )
 }

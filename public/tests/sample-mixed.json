@@ -1,0 +1,10 @@
+{
+  "id": "sample-mixed",
+  "title": "Sample – Mixed Questions",
+  "timerMinutes": null,
+  "questions": [
+    { "type": "single", "text": "Which word is spelled correctly?", "options": ["SHIPE", "SHEEP", "SHEPE"], "correct": 1, "marks": 1 },
+    { "type": "multiple", "text": "Which of these are animals?", "options": ["Tiger", "Table", "Zebra", "Chair"], "correct": [0, 2], "marks": 2 },
+    { "type": "text", "text": "Write the opposite of hot.", "answers": ["cold"], "marks": 1 }
+  ]
+}

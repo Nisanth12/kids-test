@@ -1,3 +1,4 @@
 [
-  { "id": "sample-test", "title": "Sample Test – Counting" }
+  { "id": "sample-test", "title": "Sample Test – Counting" },
+  { "id": "sample-mixed", "title": "Sample – Mixed Questions" }
 ]

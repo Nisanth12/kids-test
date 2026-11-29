@@ -1,4 +1,6 @@
-// Holds a test opened from a file or previewed from the creator (in memory only).
+// Holds a test opened from a file or previewed from an editor (in memory only).
 let current = null
-export const setTest = (t) => { current = t }
+let back = null
+export const setTest = (t, backPath = null) => { current = t; back = backPath }
 export const getTest = () => current
+export const getBack = () => back

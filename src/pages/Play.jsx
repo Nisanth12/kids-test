@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { getTest } from '../lib/store'
+import { getBack, getTest } from '../lib/store'
 import Start from '../components/Start'
 import Take from '../components/Take'
 import Result from '../components/Result'
@@ -12,6 +12,7 @@ export default function Play() {
   const [phase, setPhase] = useState('start')
   const [name, setName] = useState('')
   const [answers, setAnswers] = useState({})
+  const back = id ? null : getBack() // set when previewing from an editor or draft
 
   useEffect(() => {
     if (!id) return
@@ -32,10 +33,10 @@ export default function Play() {
   if (!test) return <div className="page"><p>Loading…</p></div>
 
   if (phase === 'start') {
-    return <Start test={test} onStart={(n) => { setName(n); setPhase('take') }} />
+    return <Start test={test} back={back} onStart={(n) => { setName(n); setPhase('take') }} />
   }
   if (phase === 'take') {
     return <Take test={test} onSubmit={(a) => { setAnswers(a); setPhase('result') }} />
   }
-  return <Result test={test} name={name} answers={answers} />
+  return <Result test={test} name={name} answers={answers} back={back} />
 }
